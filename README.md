@@ -27,13 +27,20 @@ Fix: I recoded it from the highest threshold downwards, starting at 50°C and wo
 ##
 Second temp error: Redundent Code Cleanup. There was a whole lotof redundent code i didnt realise that was sitting there so i celaned it all up (e.g in the origional code lines 520 - 599 were all completly useless as i already had a way to output the colours on the led) Fix: I double checked they weret uselss and tested a saved copy without them and it worked better
 ##
-Third error: whole function logic mixup. The function and logic was very messy and over completcated so with the new understanding i had learnt in school recently i re-coded some of the functions for the RGB LED and then for the led grid which leaned everything up a whole lot better. Fix : First I created a new function called get_temperatrue_colour() which primarly returned colour value to the corresponding temperature and the linked that with another function called temp_led() which actually outputed colours from parameters from get_temperature_colour(), through a whole function called show_temperature which was used to link the code to the button. Then to add back in the LED grid i used the exact same logic as my origional code and put it in a function, then called that function in show_temperature
+Third temp error: whole function logic mixup. The function and logic was very messy and over completcated so with the new understanding i had learnt in school recently i re-coded some of the functions for the RGB LED and then for the led grid which leaned everything up a whole lot better. Fix : First I created a new function called get_temperatrue_colour() which primarly returned colour value to the corresponding temperature and the linked that with another function called temp_led() which actually outputed colours from parameters from get_temperature_colour(), through a whole function called show_temperature which was used to link the code to the button. Then to add back in the LED grid i used the exact same logic as my origional code and put it in a function, then called that function in show_temperature
 ##
-Fourth error: Lack of repition. The code worked however i had to constantly press the button for it to change. Fix: i had to make a new function called activate_temperature_mode() which displayed the temperature symbol once and then defined the variable temperatur_mode as true. This triggers an while true which allows for show_temperature to run constantly
+Fourth temp error: Lack of repition. The code worked however i had to constantly press the button for it to change. Fix: i had to make a new function called activate_temperature_mode() which displayed the temperature symbol once and then defined the variable temperatur_mode as true. This triggers an while true which allows for show_temperature to run constantly
 ##
 RESULT: The Fixed Temperature code: [View the new temperature code](https://github.com/kunaimaster77-cmyk/Project-0-basics/blob/f82f1b50918aaf40d0db4884941a5d7230a4a169/code/temperature_code)
-
-### Second fix:
+##
+### Second fix: BRIGHTNESS
+I knew that the brightness would be much easier to fix becuase i already did the temperature and i knew most of the key logic errors
+##
+First brightness error: 
+##
+Second brightness error
+##
+Third brightness error
 
 
 
