@@ -40,7 +40,7 @@ First brightness error: Completing grid function and led functions. I realised i
 ##
 Second brightness error: decreasing brightness values. a very impactful error in the logic was that i could increase the led grid lighting up when increaseing the brightness but i could not decrease it, this is becuase the led would not reset each time the brightness changed so it would include the previous leds. Fix : Very simple fix to this was to add a "basic.clear_screen()" to the start of the "bright_grid()" function.
 ##
-RESULT: There was very few error in this part becuase it was overall very similar to the temp function, the aim for the brightness was to adjust the brightness of the led depending on the brightness of the room, (for example, if it was dark the light would increase) and also display the light level on the grid. The Fixed brightness code: 
+RESULT: There was very few error in this part becuase it was overall very similar to the temp function, the aim for the brightness was to adjust the brightness of the led depending on the brightness of the room, (for example, if it was dark the light would increase) and also display the light level on the grid. The Fixed brightness code: [View the Brightness Code](code/brightness_code.py)
 
 
 
