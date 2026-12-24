@@ -43,7 +43,6 @@ Second brightness error: decreasing brightness values. a very impactful error in
 RESULT: There was very few error in this part becuase it was overall very similar to the temp function, the aim for the brightness was to adjust the brightness of the led depending on the brightness of the room, (for example, if it was dark the light would increase) and also display the light level on the grid. The Fixed brightness code: [View the Brightness Code](code/brightness_code.py)
 
 
-
 ### Final code
-
+For the final code i had to combine the tmeperature and brightness components into one workable code 
 
