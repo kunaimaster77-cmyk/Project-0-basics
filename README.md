@@ -31,16 +31,16 @@ Third temp error: whole function logic mixup. The function and logic was very me
 ##
 Fourth temp error: Lack of repition. The code worked however i had to constantly press the button for it to change. Fix: i had to make a new function called activate_temperature_mode() which displayed the temperature symbol once and then defined the variable temperatur_mode as true. This triggers an while true which allows for show_temperature to run constantly
 ##
-RESULT: The Fixed Temperature code: [View the new temperature code](https://github.com/kunaimaster77-cmyk/Project-0-basics/blob/f82f1b50918aaf40d0db4884941a5d7230a4a169/code/temperature_code)
+RESULT: There was quite a few errors in this becuase i hadd a lot of confusing redundent code in this part however i managed to simplify it down to maagable parts, the aim for the brightness was to display an colour on the led reffecting the temperature in the room as well as dislpay the temperature on the grid. The Fixed Temperature code: [View the new temperature code](https://github.com/kunaimaster77-cmyk/Project-0-basics/blob/f82f1b50918aaf40d0db4884941a5d7230a4a169/code/temperature_code)
 ##
 ### Second fix: BRIGHTNESS
 I knew that the brightness would be much easier to fix becuase i already did the temperature and i knew most of the key logic errors
 ##
-First brightness error: 
+First brightness error: Completing grid function and led functions. I realised in the origional code I had not worked much on the brightness part so I had to start by creating a "bright_grid()" and "get_brightness_colour()" functions which allowed me to create the rgb led and led grid values at the different brightnesses.
 ##
-Second brightness error
+Second brightness error: decreasing brightness values. a very impactful error in the logic was that i could increase the led grid lighting up when increaseing the brightness but i could not decrease it, this is becuase the led would not reset each time the brightness changed so it would include the previous leds. Fix : Very simple fix to this was to add a "basic.clear_screen()" to the start of the "bright_grid()" function.
 ##
-Third brightness error
+RESULT: There was very few error in this part becuase it was overall very similar to the temp function, the aim for the brightness was to adjust the brightness of the led depending on the brightness of the room, (for example, if it was dark the light would increase) and also display the light level on the grid. The Fixed brightness code: 
 
 
 
